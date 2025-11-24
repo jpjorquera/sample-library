@@ -158,6 +158,20 @@ The database uses a PostgreSQL schema named `library` with the following main en
 
 See `api/scripts/db.sql` for the complete schema definition.
 
+---
+
+### 📚 Documentation
+
+Additional documentation and diagrams are available in the `docs/` directory:
+
+- **[Loan Book Flow](docs/loan-book-flow.md)** - Sequence diagram showing the complete flow of loaning a book, including all validation checks at each layer (Handler, Service, Repository, Database)
+- **[Server Architecture](docs/architecture.drawio.svg)** - High-level architecture diagram showing the system components (Client, Server, Database) and their communication
+- **[Database Model](docs/database_model.drawio.svg)** - UML diagram of the database schema
+
+These diagrams can be viewed in draw.io or any compatible diagram viewer.
+
+---
+
 ### ✅ Notes
 
 - The backend API serves the built frontend application from the `api/public/` directory in production.
