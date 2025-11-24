@@ -107,31 +107,6 @@ sudo nginx -s stop -c $(pwd)/nginx.dev.conf
 
 ---
 
-### 📡 API Endpoints
-
-#### Public Endpoints
-
-- `POST /api/login` - User login
-- `POST /api/logout` - User logout
-- `GET /health` - Health check
-- `GET /api/users` - Get all users
-
-#### Protected Endpoints
-
-- `GET /api/users/me/loans` - Get current user's loans (requires `view_own_book_loans` permission)
-- `GET /api/books` - Get books catalog (requires `view_books` permission)
-- `POST /api/books` - Create book (requires `create_book` permission)
-- `PUT /api/books/:id` - Update book (requires `update_book` permission)
-- `DELETE /api/books/:id` - Delete book (requires `delete_book` permission)
-- `POST /api/books/:id/loan` - Loan a book (requires `loan_book` permission)
-- `POST /api/books/:id/reserve` - Reserve a book (requires `reserve_book` permission)
-- `POST /api/users/me/loans/:id/return` - Return a loan (requires `return_own_loan` permission)
-- `POST /api/users/me/loans/:id/lend` - Lend a loan to another user (requires `lend_own_book` permission)
-
-For detailed endpoint documentation with request/response examples, see the [API README](api/README.md#-endpoints).
-
----
-
 ### 📂 Project structure
 
 ```
