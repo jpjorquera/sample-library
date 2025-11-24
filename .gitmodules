@@ -1,6 +1,6 @@
 [submodule "ui"]
 	path = ui
-	url = ./ui
+	url = git@github.com:jpjorquera/sample-library-ui.git
 [submodule "api"]
 	path = api
-	url = ./api
+	url = git@github.com:jpjorquera/sample-library-api.git
